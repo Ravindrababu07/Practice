@@ -1,0 +1,2 @@
+2025-05-17 18:56:33,502 [18] INFO  Practice.Controllers.ValuesController - Class: ValuesController :: ProductShortDetails - Begin
+2025-05-17 18:56:33,512 [18] INFO  Practice.Controllers.ValuesController - Class: ValuesController :: ProductShortDetails - Begin

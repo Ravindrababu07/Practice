@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Practice_c#\\Practice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC1898C-3592-42CD-BCC5-9EB6C0259468}|..\\PracticeModel\\PracticeModel.csproj|d:\\practice_c#\\practicemodel\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49B7ECEA-5CB3-4827-B12E-2A0442060BE0}|..\\User\\User.csproj|d:\\practice_c#\\user\\userdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49B7ECEA-5CB3-4827-B12E-2A0442060BE0}|..\\User\\User.csproj|d:\\practice_c#\\user\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51B2AD52-3F18-44E6-A61D-F67CCDD4C11D}|Practice.csproj|d:\\practice_c#\\practice\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51B2AD52-3F18-44E6-A61D-F67CCDD4C11D}|Practice.csproj|solutionrelative:controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810F63F2-BB3A-49F3-A021-2815271EE984}|..\\PracticeInterface\\PracticeInterface.csproj|d:\\practice_c#\\practiceinterface\\iuserdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810F63F2-BB3A-49F3-A021-2815271EE984}|..\\PracticeInterface\\PracticeInterface.csproj|d:\\practice_c#\\practiceinterface\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F51DE51-ADE3-494F-9142-A6F408AC39CC}|..\\DataBase\\DataBase.csproj|d:\\practice_c#\\database\\practicedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC1898C-3592-42CD-BCC5-9EB6C0259468}|..\\PracticeModel\\PracticeModel.csproj|d:\\practice_c#\\practicemodel\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserDao.cs",
+              "DocumentMoniker": "D:\\Practice_c#\\User\\UserDao.cs",
+              "RelativeDocumentMoniker": "..\\User\\UserDao.cs",
+              "ToolTip": "D:\\Practice_c#\\User\\UserDao.cs",
+              "RelativeToolTip": "..\\User\\UserDao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T14:10:33.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUserDao.cs",
+              "DocumentMoniker": "D:\\Practice_c#\\PracticeInterface\\IUserDao.cs",
+              "RelativeDocumentMoniker": "..\\PracticeInterface\\IUserDao.cs",
+              "ToolTip": "D:\\Practice_c#\\PracticeInterface\\IUserDao.cs",
+              "RelativeToolTip": "..\\PracticeInterface\\IUserDao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T14:02:08.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUser.cs",
+              "DocumentMoniker": "D:\\Practice_c#\\PracticeInterface\\IUser.cs",
+              "RelativeDocumentMoniker": "..\\PracticeInterface\\IUser.cs",
+              "ToolTip": "D:\\Practice_c#\\PracticeInterface\\IUser.cs",
+              "RelativeToolTip": "..\\PracticeInterface\\IUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T14:01:24.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PracticeDbContext.cs",
+              "DocumentMoniker": "D:\\Practice_c#\\DataBase\\PracticeDbContext.cs",
+              "RelativeDocumentMoniker": "..\\DataBase\\PracticeDbContext.cs",
+              "ToolTip": "D:\\Practice_c#\\DataBase\\PracticeDbContext.cs",
+              "RelativeToolTip": "..\\DataBase\\PracticeDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T13:40:09.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "D:\\Practice_c#\\PracticeModel\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "..\\PracticeModel\\LoginRequestDto.cs",
+              "ToolTip": "D:\\Practice_c#\\PracticeModel\\LoginRequestDto.cs",
+              "RelativeToolTip": "..\\PracticeModel\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T12:52:31.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Practice_c#\\User\\User.cs",
+              "RelativeDocumentMoniker": "..\\User\\User.cs",
+              "ToolTip": "D:\\Practice_c#\\User\\User.cs",
+              "RelativeToolTip": "..\\User\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T12:49:49.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ValuesController.cs",
+              "DocumentMoniker": "D:\\Practice_c#\\Practice\\Controllers\\ValuesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ValuesController.cs",
+              "ToolTip": "D:\\Practice_c#\\Practice\\Controllers\\ValuesController.cs",
+              "RelativeToolTip": "Controllers\\ValuesController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwCoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T12:28:36.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\Practice_c#\\PracticeModel\\UserDto.cs",
+              "RelativeDocumentMoniker": "..\\PracticeModel\\UserDto.cs",
+              "ToolTip": "D:\\Practice_c#\\PracticeModel\\UserDto.cs",
+              "RelativeToolTip": "..\\PracticeModel\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T16:26:40.05Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
