@@ -1,0 +1,11 @@
+D:\Practice_c#\PracticeModel\bin\Debug\net8.0\PracticeModel.deps.json
+D:\Practice_c#\PracticeModel\bin\Debug\net8.0\PracticeModel.dll
+D:\Practice_c#\PracticeModel\bin\Debug\net8.0\PracticeModel.pdb
+D:\Practice_c#\PracticeModel\obj\Debug\net8.0\PracticeModel.GeneratedMSBuildEditorConfig.editorconfig
+D:\Practice_c#\PracticeModel\obj\Debug\net8.0\PracticeModel.AssemblyInfoInputs.cache
+D:\Practice_c#\PracticeModel\obj\Debug\net8.0\PracticeModel.AssemblyInfo.cs
+D:\Practice_c#\PracticeModel\obj\Debug\net8.0\PracticeModel.csproj.CoreCompileInputs.cache
+D:\Practice_c#\PracticeModel\obj\Debug\net8.0\PracticeModel.dll
+D:\Practice_c#\PracticeModel\obj\Debug\net8.0\refint\PracticeModel.dll
+D:\Practice_c#\PracticeModel\obj\Debug\net8.0\PracticeModel.pdb
+D:\Practice_c#\PracticeModel\obj\Debug\net8.0\ref\PracticeModel.dll

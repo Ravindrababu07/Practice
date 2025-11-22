@@ -1,0 +1,15 @@
+D:\Practice_c#\PracticeInterface\bin\Debug\net8.0\PracticeInterface.deps.json
+D:\Practice_c#\PracticeInterface\bin\Debug\net8.0\PracticeInterface.dll
+D:\Practice_c#\PracticeInterface\bin\Debug\net8.0\PracticeInterface.pdb
+D:\Practice_c#\PracticeInterface\obj\Debug\net8.0\PracticeInterface.GeneratedMSBuildEditorConfig.editorconfig
+D:\Practice_c#\PracticeInterface\obj\Debug\net8.0\PracticeInterface.AssemblyInfoInputs.cache
+D:\Practice_c#\PracticeInterface\obj\Debug\net8.0\PracticeInterface.AssemblyInfo.cs
+D:\Practice_c#\PracticeInterface\obj\Debug\net8.0\PracticeInterface.csproj.CoreCompileInputs.cache
+D:\Practice_c#\PracticeInterface\obj\Debug\net8.0\PracticeInterface.dll
+D:\Practice_c#\PracticeInterface\obj\Debug\net8.0\refint\PracticeInterface.dll
+D:\Practice_c#\PracticeInterface\obj\Debug\net8.0\PracticeInterface.pdb
+D:\Practice_c#\PracticeInterface\obj\Debug\net8.0\ref\PracticeInterface.dll
+D:\Practice_c#\PracticeInterface\bin\Debug\net8.0\PracticeModel.dll
+D:\Practice_c#\PracticeInterface\bin\Debug\net8.0\PracticeModel.pdb
+D:\Practice_c#\PracticeInterface\obj\Debug\net8.0\PracticeInterface.csproj.AssemblyReference.cache
+D:\Practice_c#\PracticeInterface\obj\Debug\net8.0\Practice.CA0C7D71.Up2Date

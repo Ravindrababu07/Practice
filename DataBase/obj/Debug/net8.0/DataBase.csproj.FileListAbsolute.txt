@@ -1,0 +1,17 @@
+D:\Practice_c#\DataBase\bin\Debug\net8.0\DataBase.deps.json
+D:\Practice_c#\DataBase\bin\Debug\net8.0\DataBase.dll
+D:\Practice_c#\DataBase\bin\Debug\net8.0\DataBase.pdb
+D:\Practice_c#\DataBase\obj\Debug\net8.0\DataBase.csproj.AssemblyReference.cache
+D:\Practice_c#\DataBase\obj\Debug\net8.0\DataBase.GeneratedMSBuildEditorConfig.editorconfig
+D:\Practice_c#\DataBase\obj\Debug\net8.0\DataBase.AssemblyInfoInputs.cache
+D:\Practice_c#\DataBase\obj\Debug\net8.0\DataBase.AssemblyInfo.cs
+D:\Practice_c#\DataBase\obj\Debug\net8.0\DataBase.csproj.CoreCompileInputs.cache
+D:\Practice_c#\DataBase\obj\Debug\net8.0\DataBase.dll
+D:\Practice_c#\DataBase\obj\Debug\net8.0\refint\DataBase.dll
+D:\Practice_c#\DataBase\obj\Debug\net8.0\DataBase.pdb
+D:\Practice_c#\DataBase\obj\Debug\net8.0\ref\DataBase.dll
+D:\Practice_c#\DataBase\bin\Debug\net8.0\PracticeInterface.dll
+D:\Practice_c#\DataBase\bin\Debug\net8.0\PracticeModel.dll
+D:\Practice_c#\DataBase\bin\Debug\net8.0\PracticeInterface.pdb
+D:\Practice_c#\DataBase\bin\Debug\net8.0\PracticeModel.pdb
+D:\Practice_c#\DataBase\obj\Debug\net8.0\DataBase.csproj.Up2Date
