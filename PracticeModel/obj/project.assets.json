@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Practice_c#\\PracticeModel\\PracticeModel.csproj",
+      "projectUniqueName": "D:\\git practic\\PracticeModel\\PracticeModel.csproj",
       "projectName": "PracticeModel",
-      "projectPath": "D:\\Practice_c#\\PracticeModel\\PracticeModel.csproj",
+      "projectPath": "D:\\git practic\\PracticeModel\\PracticeModel.csproj",
       "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-      "outputPath": "D:\\Practice_c#\\PracticeModel\\obj\\",
+      "outputPath": "D:\\git practic\\PracticeModel\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

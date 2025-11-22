@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "gYMT0+6GKD0=",
+  "dgSpecHash": "+6w5c/xa3C4=",
   "success": true,
-  "projectFilePath": "D:\\Practice_c#\\Practice\\Practice.csproj",
+  "projectFilePath": "D:\\git practic\\Practice\\Practice.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Admin\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\Admin\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

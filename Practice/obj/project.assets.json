@@ -3386,11 +3386,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Practice_c#\\Practice\\Practice.csproj",
+      "projectUniqueName": "D:\\git practic\\Practice\\Practice.csproj",
       "projectName": "Practice",
-      "projectPath": "D:\\Practice_c#\\Practice\\Practice.csproj",
+      "projectPath": "D:\\git practic\\Practice\\Practice.csproj",
       "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-      "outputPath": "D:\\Practice_c#\\Practice\\obj\\",
+      "outputPath": "D:\\git practic\\Practice\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -3412,17 +3412,17 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "D:\\Practice_c#\\DataBase\\DataBase.csproj": {
-              "projectPath": "D:\\Practice_c#\\DataBase\\DataBase.csproj"
+            "D:\\git practic\\DataBase\\DataBase.csproj": {
+              "projectPath": "D:\\git practic\\DataBase\\DataBase.csproj"
             },
-            "D:\\Practice_c#\\PracticeInterface\\PracticeInterface.csproj": {
-              "projectPath": "D:\\Practice_c#\\PracticeInterface\\PracticeInterface.csproj"
+            "D:\\git practic\\PracticeInterface\\PracticeInterface.csproj": {
+              "projectPath": "D:\\git practic\\PracticeInterface\\PracticeInterface.csproj"
             },
-            "D:\\Practice_c#\\PracticeModel\\PracticeModel.csproj": {
-              "projectPath": "D:\\Practice_c#\\PracticeModel\\PracticeModel.csproj"
+            "D:\\git practic\\PracticeModel\\PracticeModel.csproj": {
+              "projectPath": "D:\\git practic\\PracticeModel\\PracticeModel.csproj"
             },
-            "D:\\Practice_c#\\User\\User.csproj": {
-              "projectPath": "D:\\Practice_c#\\User\\User.csproj"
+            "D:\\git practic\\User\\User.csproj": {
+              "projectPath": "D:\\git practic\\User\\User.csproj"
             }
           }
         }
