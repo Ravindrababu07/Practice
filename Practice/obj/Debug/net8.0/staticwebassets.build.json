@@ -1,12 +1,1 @@
-{
-  "Version": 1,
-  "Hash": "EeSpifcRZxGp0vgFqSgC9Lk5K+NAm2WEpQ0LR0SKu1A=",
-  "Source": "Practice",
-  "BasePath": "_content/Practice",
-  "Mode": "Default",
-  "ManifestType": "Build",
-  "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": [],
-  "Endpoints": []
-}
+{"Version":1,"Hash":"7zdiR2eAPsYnljvecAdQHzC3oSMfwe6/IUNcn0cEC/c=","Source":"Practice","BasePath":"/","Mode":"Root","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}
