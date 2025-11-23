@@ -15,3 +15,21 @@ D:\Practice_c#\DataBase\bin\Debug\net8.0\PracticeModel.dll
 D:\Practice_c#\DataBase\bin\Debug\net8.0\PracticeInterface.pdb
 D:\Practice_c#\DataBase\bin\Debug\net8.0\PracticeModel.pdb
 D:\Practice_c#\DataBase\obj\Debug\net8.0\DataBase.csproj.Up2Date
+D:\git practic\DataBase\bin\Debug\net8.0\DataBase.deps.json
+D:\git practic\DataBase\bin\Debug\net8.0\DataBase.dll
+D:\git practic\DataBase\bin\Debug\net8.0\DataBase.pdb
+D:\git practic\DataBase\bin\Debug\net8.0\PracticeInterface.dll
+D:\git practic\DataBase\bin\Debug\net8.0\PracticeModel.dll
+D:\git practic\DataBase\bin\Debug\net8.0\PracticeInterface.pdb
+D:\git practic\DataBase\bin\Debug\net8.0\PracticeModel.pdb
+D:\git practic\DataBase\obj\Debug\net8.0\DataBase.csproj.AssemblyReference.cache
+D:\git practic\DataBase\obj\Debug\net8.0\DataBase.GeneratedMSBuildEditorConfig.editorconfig
+D:\git practic\DataBase\obj\Debug\net8.0\DataBase.AssemblyInfoInputs.cache
+D:\git practic\DataBase\obj\Debug\net8.0\DataBase.AssemblyInfo.cs
+D:\git practic\DataBase\obj\Debug\net8.0\DataBase.csproj.CoreCompileInputs.cache
+D:\git practic\DataBase\obj\Debug\net8.0\DataBase.sourcelink.json
+D:\git practic\DataBase\obj\Debug\net8.0\DataBase.csproj.Up2Date
+D:\git practic\DataBase\obj\Debug\net8.0\DataBase.dll
+D:\git practic\DataBase\obj\Debug\net8.0\refint\DataBase.dll
+D:\git practic\DataBase\obj\Debug\net8.0\DataBase.pdb
+D:\git practic\DataBase\obj\Debug\net8.0\ref\DataBase.dll

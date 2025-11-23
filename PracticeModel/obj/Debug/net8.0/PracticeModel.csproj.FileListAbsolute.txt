@@ -9,3 +9,15 @@ D:\Practice_c#\PracticeModel\obj\Debug\net8.0\PracticeModel.dll
 D:\Practice_c#\PracticeModel\obj\Debug\net8.0\refint\PracticeModel.dll
 D:\Practice_c#\PracticeModel\obj\Debug\net8.0\PracticeModel.pdb
 D:\Practice_c#\PracticeModel\obj\Debug\net8.0\ref\PracticeModel.dll
+D:\git practic\PracticeModel\bin\Debug\net8.0\PracticeModel.deps.json
+D:\git practic\PracticeModel\bin\Debug\net8.0\PracticeModel.dll
+D:\git practic\PracticeModel\bin\Debug\net8.0\PracticeModel.pdb
+D:\git practic\PracticeModel\obj\Debug\net8.0\PracticeModel.GeneratedMSBuildEditorConfig.editorconfig
+D:\git practic\PracticeModel\obj\Debug\net8.0\PracticeModel.AssemblyInfoInputs.cache
+D:\git practic\PracticeModel\obj\Debug\net8.0\PracticeModel.AssemblyInfo.cs
+D:\git practic\PracticeModel\obj\Debug\net8.0\PracticeModel.csproj.CoreCompileInputs.cache
+D:\git practic\PracticeModel\obj\Debug\net8.0\PracticeModel.sourcelink.json
+D:\git practic\PracticeModel\obj\Debug\net8.0\PracticeModel.dll
+D:\git practic\PracticeModel\obj\Debug\net8.0\refint\PracticeModel.dll
+D:\git practic\PracticeModel\obj\Debug\net8.0\PracticeModel.pdb
+D:\git practic\PracticeModel\obj\Debug\net8.0\ref\PracticeModel.dll
